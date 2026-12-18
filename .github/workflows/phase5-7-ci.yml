@@ -4,10 +4,6 @@ name: Phase 5-7 CI/CD Pipeline
 # .github/actions/install-eigen3/action.yml
 
 on:
-  push:
-    branches: [main, develop, 'feature/phase5-7-*']
-  pull_request:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
